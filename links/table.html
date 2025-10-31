@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Tables</title>
+        <style>
+            thead{
+                background-color: aliceblue;
+            }
+            tbody{
+                background-color: bisque;
+            }
+            tfoot{
+                background-color: azure;
+            }
+        </style>
+    </head>
+    <body>
+       <table border="1">
+            <thead>
+                <tr>
+                    <th>Products</th>
+                    <th>Units</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Laptop</td>
+                    <td>25</td>
+                </tr>
+                <tr>
+                    <td>Mobile</td>
+                    <td>25</td>
+                </tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                    <td>Total</td>
+                    <td>50</td>
+                </tr>
+            </tfoot>
+       </table>
+
+       <br>
+       <hr>
+       <br>
+
+       <table border="1">
+            <thead>
+                <tr>
+                    <th rowspan="2">Name</th>
+                    <th colspan="2">Scores</th>
+                </tr>
+                <tr>
+                    <th>Maths</th>
+                    <th>Science</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Alice</td>
+                    <td>90</td>
+                    <td>85</td>
+                </tr>
+            </tbody>
+       </table>
+    </body>
+</html>

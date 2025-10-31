@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Forms</title>
+    </head>
+    <body>
+        <form action="#" method="post">
+            <fieldset>
+                <legend>User Information</legend>
+                <label>Name:</label>
+                <input type="text" name="name" id="name" placeholder="Write your Name" value="John" maxlength="5" required><br><br>
+                <label>Password:</label>
+                <input type="password" name="password" id="password" autofocus required><br><br>
+                <label>Email:</label>
+                <input type="email" name="email" id="email" disabled>
+                <br><br>
+                <label>Course:</label>
+                A1 <input type="checkbox" value="a1" id="course_a1" name="course" checked>
+                A2 <input type="checkbox" value="a2" id="course_a2" name="course">
+                A3 <input type="checkbox" value="a3" id="course_a3" name="course">
+                <br><br>
+                <label>Gender:</label>
+                Male <input type="radio" value="Male" id="male_gender" name="gender" checked>
+                Female <input type="radio" value="Female" id="female_gender" name="gender">
+                <br><br>
+                <label>DOB:</label>
+                <input type="date" name="date" id="date">
+                <br><br>
+                <label>Comments:</label>
+                <textarea rows="4" cols="30" name="comments" id="comments">Write your comment</textarea>
+                <br><br>
+                <input type="submit" value="Send" id="send">
+                <input type="reset" value="Reset" id="reset">
+                <br><br>
+                <button type="submit" name="submit" id="submit">
+                    Send
+                </button>
+                <button type="reset" name="reset_a" id="reset_a">Reset</button>
+            </fieldset>
+        </form>
+    </body>
+</html>
